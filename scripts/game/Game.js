@@ -1112,7 +1112,8 @@ if(window.location.search){
 	    queryParams[split[0]] = split[1];
 	});
 }
-if(queryParams.c){
+// Evolving Play edition: no swearing unless ?cuss=1 (school audiences).
+if(!queryParams.cuss){
 	window.NO_CUSS_MODE = true;
 }else{
 	var doCuss = document.createElement("style");

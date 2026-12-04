@@ -24,7 +24,8 @@
 
 	<!-- Styles -->
 	<link rel="stylesheet" type="text/css" href="styles/game.css">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<link rel="stylesheet" type="text/css" href="ep/ep-edition.css">
 
 </head>
 <body>
@@ -108,9 +109,9 @@
 		<p style="color:#999; font-size: 16px; line-height: 1.3em;">
 			other notes: alcohol abuse, sexuality<span class="hide-if-cuss-free">, a @✩$!load of swearing</span>
 		</p>
-		<p>
-			<a target="_blank" href="https://ncase.me/mental-health/">mental health tips &amp; resources</a>
-			&#x1f517;
+		<p style="color:#ff4040">
+			You play the anxiety: a wolf trying to protect its human. Choose what to warn them about, and watch what
+			your choices do to them. Each act takes about 10 minutes.
 		</p>
 		<div id="cn_ok" onclick="publish('hide_cn');" style="float:none">
 			ok <div class="mini-icon" pic="ok" style="top: 3px;"></div>
@@ -121,36 +122,13 @@
 	<!-- ABOUT -->
 	<div id="about"><!-- about=yes-->
 		<div id="about_words">
-
-			<!-- TRANSLATE THIS -->
-			<div style="font-size: 40px; margin-top: 42px; line-height: 30px;">
-				mental health
-				<a href="https://ncase.me/mental-health/" target="_blank">resources</a>
+			<!-- Evolving Play edition: credits only, no outside links (it runs inside the Playground). -->
+			<div style="font-size: 30px; margin-top: 42px; line-height: 34px;">
+				Adventures With Anxiety<br>by Nicky Case, music by Monplaisir
 			</div>
-
-			<div style="margin-top: 26px; color: #999;">
-				&mdash; or &mdash;
+			<div style="font-size: 20px; margin-top: 26px; color: #999; line-height: 26px;">
+				Public domain (CC0), shared freely by its makers.<br>Evolving Play edition: made to fit phones and tablets.
 			</div>
-
-			<div style="font-size: 25px; text-align: left; width: 170px;
-						margin-left: 165px; line-height: 25px; margin-top: 31px;">
-
-				<!-- TRANSLATE ALL THIS -->
-				<div>
-					play more of
-					<a href="https://ncase.me" target="_blank">my shtuff</a>
-				</div>
-				<div style="margin-top: 32px;">
-					throw coins<br>at me
-					<a href="https://www.patreon.com/ncase" target="_blank">on Patreon</a>
-				</div>
-				<div style="margin-top: 28px;">
-					please your ear-holes with Monplaisir's
-					<a href="https://chezmonplaisir.bandcamp.com/album/anxiety" target="_blank">original soundtrack</a>
-				</div>
-
-			</div>
-
 			<div id="replay"></div>
 
 			<div style="clear:both;"></div>
@@ -350,3 +328,4 @@ For your sharing pleasure:<br>
 
 <!-- LET'S GO! -->
 <script src="scripts/main.js"></script>
+<script src="ep/ep-edition.js"></script>

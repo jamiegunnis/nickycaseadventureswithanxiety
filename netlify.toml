@@ -1,0 +1,9 @@
+# Evolving Play edition, served through games.evolvingplay.org/adventures-with-anxiety/.
+[build]
+  publish = "."
+  command = ""
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "frame-ancestors https://evolvingplay.org https://www.evolvingplay.org https://games.evolvingplay.org"
+    X-Robots-Tag = "noindex"

@@ -4,6 +4,9 @@ Loader.addSounds([
 
 SceneSetup.credits = function(){
 
+	// Evolving Play edition: reaching the credits after act 4 completes the last round for the Playground.
+	if(window.EP_actFinished && _ && _.CHAPTER==4) window.EP_actFinished(4);
+
 	// BYE TABS
 	publish("hide_tabs");
 
